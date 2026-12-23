@@ -1,0 +1,7 @@
+.local/
+mlruns/
+.ruff_cache/
+.databricks/
+__pycache__/
+.pytest_cache/
+.venv/
